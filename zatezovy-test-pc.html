@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Total PC Stress Test – bezplatný zátěžový test procesoru a paměti</title>
+<meta name="description" content="Bezplatný program pro Windows, který zatíží procesor a paměť stolního počítače nebo notebooku, každý výsledek zkontroluje a řekne, jestli počítač zůstal stabilní. Jeden soubor, nic se neinstaluje.">
+<link rel="canonical" href="https://totaltest.cz/zatezovy-test-pc.html">
+<link rel="alternate" hreflang="en" href="https://totaltest.org/pc-stress-test.html">
+<link rel="alternate" hreflang="cs" href="https://totaltest.cz/zatezovy-test-pc.html">
+<link rel="alternate" hreflang="x-default" href="https://totaltest.org/pc-stress-test.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Total Test">
+<meta property="og:title" content="Total PC Stress Test – bezplatný zátěžový test procesoru a paměti">
+<meta property="og:description" content="Bezplatný program pro Windows, který zatíží procesor a paměť stolního počítače nebo notebooku, každý výsledek zkontroluje a řekne, jestli počítač zůstal stabilní. Jeden soubor, nic se neinstaluje.">
+<meta property="og:url" content="https://totaltest.cz/zatezovy-test-pc.html">
+<meta property="og:image" content="https://totaltest.cz/img/pc-stress-test-running.png">
+<meta property="og:locale" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo-pc-stress-test.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Total PC Stress Test",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 7, Windows 10, Windows 11",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CZK" },
+  "author": { "@type": "Person", "name": "Petr Mlejnek" },
+  "license": "https://opensource.org/licenses/MIT",
+  "downloadUrl": "https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest",
+  "url": "https://totaltest.cz/zatezovy-test-pc.html"
+}
+</script>
+</head>
+<body class="stress">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+    <nav class="site-nav" aria-label="Nástroje">
+      <a href="test-disku.html">Total Disk Test</a>
+      <a href="zatezovy-test-pc.html" aria-current="page">Total PC Stress Test</a>
+    </nav>
+    <a class="lang" href="https://totaltest.org/pc-stress-test.html" lang="en" hreflang="en">English</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-title">
+      <img src="img/logo-pc-stress-test.png" alt="" width="60" height="60">
+      <h1>Total PC Stress Test</h1>
+    </div>
+    <p class="lead">Zatíží procesor a paměť stolního počítače nebo notebooku a srozumitelně řekne, jestli počítač zůstal stabilní.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows 10 a 11</a>
+      <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest-Win7.exe">Stáhnout pro Windows 7</a>
+    </div>
+    <p class="meta" data-release="PetrMlejnek/total-pc-stress-test" data-asset="TotalPcStressTest.exe" data-template="Verze {version} · vydáno {date} · {size} · zdarma">Zdarma · jeden soubor · nic se neinstaluje</p>
+
+    <figure>
+      <div class="frame"><img src="img/pc-stress-test-running.png" alt="Okno programu Total PC Stress Test během společného testu procesoru a paměti: dlaždice s výsledkem a grafy vytížení" width="1220" height="920"></div>
+      <figcaption>Krátká ukázka, která zatěžuje 3 z 12 vláken procesoru a 1 GB paměti. Snímek je z anglického rozhraní, program umí i češtinu.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Kdy se hodí</h2>
+    <div class="grid">
+      <div class="feature">
+        <h3>Nová nebo použitá paměť či procesor</h3>
+        <p>Po osazení prověříte, jestli počítač při zátěži počítá a zapisuje do paměti správně.</p>
+      </div>
+      <div class="feature">
+        <h3>XMP, EXPO nebo přetaktování</h3>
+        <p>Po změně nastavení v BIOSu prověříte, jestli počítač zůstal stabilní.</p>
+      </div>
+      <div class="feature">
+        <h3>Počítač zamrzá nebo se restartuje</h3>
+        <p>Když se to děje bez zjevné příčiny, test pomůže zjistit, jestli za tím může být procesor nebo paměť.</p>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>Než test spustíte, uložte si rozdělanou práci.</strong>
+      Nestabilní počítač může během testu zamrznout nebo se restartovat. Test také procesor silně zahřeje, proto se ujistěte, že funguje chlazení. Program test při přehřátí sám nezastaví; ochrana před přehřátím zůstává na procesoru a BIOSu.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Co umí</h2>
+    <div class="grid">
+      <div class="feature">
+        <h3>Test procesoru</h3>
+        <p>Každé vlákno procesoru pořád dokola počítá úlohy se známým výsledkem a každý výsledek se kontroluje. Chyba se hlásí u konkrétního jádra.</p>
+      </div>
+      <div class="feature">
+        <h3>Test paměti</h3>
+        <p>Do volné paměti zapisuje vzory a čte je zpět. U každé chyby ohlásí adresu, zapsanou hodnotu a přečtenou hodnotu.</p>
+      </div>
+      <div class="feature">
+        <h3>Tři režimy</h3>
+        <p>Procesor i paměť zároveň, jen procesor, nebo jen paměť. Doba od 10 minut do 8 hodin, nebo do zastavení.</p>
+      </div>
+      <div class="feature">
+        <h3>Grafy jako ve Správci úloh</h3>
+        <p>Vytížení procesoru celkem i po jednotlivých vláknech, obsazení paměti a frekvence procesoru.</p>
+      </div>
+      <div class="feature">
+        <h3>Protokol, který přežije pád</h3>
+        <p>Chyba se zapíše na disk ve chvíli, kdy ji test najde. Když počítač zamrzne nebo se restartuje, program to při dalším spuštění oznámí.</p>
+      </div>
+      <div class="feature">
+        <h3>Lehká zátěž</h3>
+        <p>Odhalí počítač, který je nestabilní jen při lehké, měnící se zátěži, typicky po snížení napětí procesoru.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Jak počítač otestovat</h2>
+    <ol class="steps">
+      <li><strong>Uložte si práci a zavřete ostatní programy</strong><span>Na notebooku připojte nabíječku: na baterii procesor nejede naplno.</span></li>
+      <li><strong>Nechte zvoleno Procesor i paměť a vyberte dobu</strong><span>Pro první pohled 10 minut. Než začnete věřit nové paměti nebo novému nastavení v BIOSu, hodinu nebo víc.</span></li>
+      <li><strong>Stiskněte Spustit test</strong><span>Test běží s nižší prioritou, takže počítač jde dál používat, jen reaguje pomaleji.</span></li>
+      <li><strong>Přečtěte si verdikt</strong><span>Zprávu s údaji o počítači, výsledkem a protokolem si můžete uložit do souboru.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Jak číst výsledek</h2>
+    <div class="verdicts">
+      <div class="verdict bad"><strong>Chyby</strong><span>Nalezená chyba je spolehlivý nález: bezchybný počítač tyto výpočty a zápisy do paměti zvládne vždy. Počítač není stabilní.</span></div>
+      <div class="verdict ok"><strong>Bez chyb</strong><span>V rozsahu, který test opravdu měl, počítač pracoval správně. Zvyšuje to jistotu, ale stabilitu to nedokazuje. Čím déle test běží, tím víc vypovídá.</span></div>
+      <div class="verdict warn"><strong>Pozor</strong><span>Výpočty vyšly správně, ale Windows během testu zaznamenal hardwarové chyby. Protokol u každé uvádí, kdo ji hlásí.</span></div>
+    </div>
+    <p class="tip">Když počítač během testu zamrzne, restartuje se nebo ukáže modrou obrazovku, je to také výsledek: stabilní není.</p>
+
+    <figure style="margin-top: 30px">
+      <div class="frame"><img src="img/pc-stress-test-errors.png" alt="Okno programu Total PC Stress Test po testu, který našel chyby: výsledek Chyby a červeně označené vlákno procesoru" width="1220" height="920" loading="lazy"></div>
+      <figcaption>Test, který našel chyby. Chyby na tomto snímku byly vloženy záměrně, aby bylo vidět, jak se hlásí.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Co test pod Windows nedokáže</h2>
+    <ul class="plain">
+      <li><strong>Paměť, kterou právě používá Windows a spuštěné programy, otestovat nejde.</strong> Program prověří jen volnou část a ukáže, kolik procent instalované paměti to je. Pro konečný verdikt o paměťovém modulu použijte tester, který se spouští z USB mimo Windows, například MemTest86 nebo Memtest86+.</li>
+      <li><strong>Test bez chyb není důkaz.</strong> Některé závady se projeví až po hodinách nebo při určité teplotě.</li>
+      <li><strong>Grafická karta, disky a zdroj se netestují.</strong> Disky zkontroluje <a href="test-disku.html">Total Disk Test</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="stazeni">
+  <div class="wrap">
+    <h2>Stažení a spuštění</h2>
+    <p class="intro">Program je jeden soubor. Nic se neinstaluje a oprávnění správce není potřeba.</p>
+    <div class="downloads">
+      <div class="download">
+        <h3>Windows 10 a 11</h3>
+        <p><code>TotalPcStressTest.exe</code>, pro 64bitové i 32bitové Windows.</p>
+        <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe">Stáhnout</a>
+      </div>
+      <div class="download">
+        <h3>Windows 7</h3>
+        <p><code>TotalPcStressTest-Win7.exe</code>, tentýž program sestavený pro to, co mají Windows 7 v sobě.</p>
+        <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest-Win7.exe">Stáhnout</a>
+      </div>
+    </div>
+    <ul class="plain">
+      <li><strong>Windows může před spuštěním varovat.</strong> Soubory nejsou digitálně podepsané, takže se může objevit upozornění, že jde o nerozpoznanou aplikaci. Zvolte <em>Další informace</em> a pak <em>Přesto spustit</em>. Inteligentní řízení aplikací ve Windows 11 může nepodepsaný program tam, kde je zapnuté, zablokovat úplně.</li>
+      <li><strong>Aktualizace:</strong> stáhněte novější soubor a starý jím nahraďte. Nastavení i protokoly zůstanou.</li>
+      <li><strong>Program je nový.</strong> Zatím je ověřen hlavně krátkými běhy na jednom stolním počítači s Windows 11 a na jednom starém počítači s 32bitovými Windows 7. Co je ověřeno a co ne, uvádí <a href="https://github.com/PetrMlejnek/total-pc-stress-test/blob/main/README.cs.md#stav-projektu">tabulka na GitHubu</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Časté otázky</h2>
+    <div class="faq">
+      <details>
+        <summary>Může test počítači ublížit?</summary>
+        <p>Test procesor naplno zatíží a silně zahřeje. Před přehřátím chrání počítač procesor a BIOS, které procesor zpomalí nebo počítač vypnou; program sám test při přehřátí nezastaví. Proto se předem ujistěte, že funguje chlazení, a uložte si práci.</p>
+      </details>
+      <details>
+        <summary>Jak dlouho má test běžet?</summary>
+        <p>Pro první pohled stačí 10 minut. Než začnete věřit nové paměti nebo novému nastavení v BIOSu, nechte ho běžet hodinu nebo víc. Test kratší než asi hodinu ve výsledku sám říká, že je na důkaz příliš krátký.</p>
+      </details>
+      <details>
+        <summary>Nahradí MemTest86?</summary>
+        <p>Ne. Pod Windows jde otestovat jen volná paměť. Tester spouštěný z USB mimo Windows vidí paměť celou. Total PC Stress Test je jednoduchá první kontrola.</p>
+      </details>
+      <details>
+        <summary>Je program opravdu zdarma?</summary>
+        <p>Ano. Nic v něm není zamčené a sám o peníze nikdy nežádá. Kdo chce, může autorovi poděkovat dobrovolným příspěvkem.</p>
+      </details>
+      <details>
+        <summary>Posílá program někam moje data?</summary>
+        <p>Ne. Program se nikdy nepřipojuje k internetu: nekontroluje aktualizace a nic nikam neposílá.</p>
+      </details>
+    </div>
+    <ul class="links">
+      <li><a href="https://github.com/PetrMlejnek/total-pc-stress-test/blob/main/README.cs.md">Podrobný návod</a></li>
+      <li><a href="https://github.com/PetrMlejnek/total-pc-stress-test">Zdrojový kód na GitHubu</a></li>
+      <li><a href="https://github.com/PetrMlejnek/total-pc-stress-test/issues/new/choose">Nahlásit chybu</a></li>
+      <li><a href="test-disku.html">Kontrola disků: Total Disk Test</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Odkazy">
+      <a href="https://github.com/PetrMlejnek/total-disk-test">Total Disk Test na GitHubu</a>
+      <a href="https://github.com/PetrMlejnek/total-pc-stress-test">Total PC Stress Test na GitHubu</a>
+      <a href="https://ko-fi.com/petrmlejnek">Podpořit autora</a>
+    </nav>
+    <p>© 2026 Petr Mlejnek. Programy jsou svobodný software s licencí MIT a jsou poskytovány bez záruky. Znak vychází z ochranné známky Petra Mlejnka.</p>
+    <p>Tato stránka nepoužívá cookies ani měření návštěvnosti. Číslo aktuální verze si načítá z GitHubu.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

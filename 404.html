@@ -3,17 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Total Test</title>
-<script>
-(function () {
-  var p = location.pathname.replace(/^\/+/, "");
-  if (p.indexOf("cs/") === 0) { p = p.slice(3); }
-  location.replace("https://totaltest.org/cs/" + p + location.search + location.hash);
-})();
-</script>
-<noscript><meta http-equiv="refresh" content="0; url=https://totaltest.org/cs/"></noscript>
+<title>Stránka nenalezena – Total Test</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/logo-disk-test.png">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<p>Stránka Total Test je na adrese <a href="https://totaltest.org/cs/">totaltest.org/cs/</a>.</p>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>Stránka nenalezena</h1>
+    <p class="lead">Tato adresa neexistuje.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/">Na úvodní stránku</a>
+      <a class="btn btn-secondary" href="https://totaltest.org/" lang="en">Total Test in English</a>
+    </div>
+  </div>
+</section>
+</main>
+
 </body>
 </html>
