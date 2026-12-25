@@ -3,28 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Total Test – bezplatná kontrola disků a zátěžový test počítače</title>
-<meta name="description" content="Total Disk Test zkontroluje pevné disky, SSD a flash disky. Total PC Stress Test zatíží procesor a paměť a řekne, jestli je počítač stabilní. Zdarma, jeden soubor, nic se neinstaluje, Windows 7 až 11.">
+<title>Total Test – bezplatná kontrola disků a zátěžový test počítače pro Windows</title>
+<meta name="description" content="Total Disk Test zkontroluje pevné disky, SSD a flash disky. Total PC Stress Test zatíží procesor a paměť a řekne, jestli počítač zůstal stabilní. Zdarma, jeden soubor, nic se neinstaluje, Windows 7 až 11.">
 <link rel="canonical" href="https://totaltest.cz/">
 <link rel="alternate" hreflang="en" href="https://totaltest.org/">
 <link rel="alternate" hreflang="cs" href="https://totaltest.cz/">
 <link rel="alternate" hreflang="x-default" href="https://totaltest.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Total Test">
-<meta property="og:title" content="Total Test – bezplatná kontrola disků a zátěžový test počítače">
-<meta property="og:description" content="Total Disk Test zkontroluje pevné disky, SSD a flash disky. Total PC Stress Test zatíží procesor a paměť a řekne, jestli je počítač stabilní. Zdarma, jeden soubor, nic se neinstaluje, Windows 7 až 11.">
+<meta property="og:title" content="Total Test – bezplatná kontrola disků a zátěžový test počítače pro Windows">
+<meta property="og:description" content="Total Disk Test zkontroluje pevné disky, SSD a flash disky. Total PC Stress Test zatíží procesor a paměť a řekne, jestli počítač zůstal stabilní. Zdarma, jeden soubor, nic se neinstaluje, Windows 7 až 11.">
 <meta property="og:url" content="https://totaltest.cz/">
 <meta property="og:image" content="https://totaltest.cz/img/disk-test-hdd-cs.png">
+<meta property="og:image:width" content="1204">
+<meta property="og:image:height" content="881">
+<meta property="og:image:alt" content="Okno programu Total Disk Test se stavem disku a mapou testu povrchu">
 <meta property="og:locale" content="cs_CZ">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo-disk-test.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<a class="skip" href="#main">Přeskočit na obsah</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+    <a class="brand" href="./"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
     <nav class="site-nav" aria-label="Nástroje">
       <a href="test-disku.html">Total Disk Test</a>
       <a href="zatezovy-test-pc.html">Total PC Stress Test</a>
@@ -33,19 +37,23 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow">Bezplatné nástroje pro Windows</p>
-    <h1>Zjistěte, jestli je váš počítač v&nbsp;pořádku</h1>
+    <h1>Zjistěte, jestli jsou disky, procesor a&nbsp;paměť v&nbsp;pořádku</h1>
     <p class="lead">Total Disk Test zkontroluje disky. Total PC Stress Test zatíží procesor a paměť. Oba řeknou výsledek obyčejnými slovy a každý je jeden malý soubor, který stačí spustit.</p>
-    <ul class="chips">
-      <li>Zdarma a bez reklam</li>
+    <div class="actions">
+      <a class="btn btn-primary disk" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout Total Disk Test</a>
+      <a class="btn btn-primary stress" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout Total PC Stress Test</a>
+    </div>
+    <ul class="chips" role="list">
+      <li>Zdarma a&nbsp;bez reklam</li>
       <li>Nic se neinstaluje</li>
       <li>Windows 7 až 11</li>
       <li>14 jazyků</li>
-      <li>Nepřipojují se k internetu</li>
+      <li>Nikdy se nepřipojují k&nbsp;internetu</li>
       <li>Otevřený zdrojový kód</li>
     </ul>
   </div>
@@ -62,22 +70,22 @@
           <h2><a href="test-disku.html">Total Disk Test</a></h2>
         </div>
         <p class="tagline">Je váš disk zdravý?</p>
-        <p>Přečte údaje, které si disk o svém stavu vede sám, a řekne Dobrý, Pozor nebo Špatný i s důvodem. Test povrchu pak na mapě ukáže vadná a pomalá místa.</p>
+        <p>Přečte údaje, které si disk o svém stavu vede sám, a řekne Dobrý, Pozor nebo Špatný i s důvodem. Test povrchu pak na mapě ukáže chybná a pomalá místa.</p>
         <ul>
-          <li>Pevné disky, SSD, NVMe, disky v USB rámečku, flash disky a paměťové karty</li>
+          <li>Pevné disky, SSD, NVMe, disky v rámečcích USB, flash disky a paměťové karty</li>
           <li>Rychlý test zhruba za minutu, úplný test každého sektoru</li>
-          <li>Rozezná padělaný flash disk s falešnou kapacitou</li>
+          <li>Odhalí padělaný flash disk s falešnou kapacitou, a to úplným testem zápisu, který disk smaže</li>
         </ul>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows 10 a 11</a>
-          <a href="test-disku.html">Windows 7 a podrobnosti&nbsp;→</a>
+          <a class="btn btn-primary" aria-label="Stáhnout pro Windows 10 a 11: Total Disk Test" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows&nbsp;10 a&nbsp;11</a>
+          <a href="test-disku.html" aria-label="Windows 7 a podrobnosti: Total Disk Test">Windows&nbsp;7 a&nbsp;podrobnosti&nbsp;→</a>
         </div>
         <p class="meta" data-release="PetrMlejnek/total-disk-test" data-asset="TotalDiskTest.exe" data-template="Verze {version} · {date} · {size}">Jeden soubor, nic se neinstaluje</p>
       </div>
     </article>
 
     <article class="product stress">
-      <a class="shot" href="zatezovy-test-pc.html" tabindex="-1" aria-hidden="true"><img src="img/pc-stress-test-running.png" alt="" width="1220" height="920"></a>
+      <a class="shot" href="zatezovy-test-pc.html" tabindex="-1" aria-hidden="true"><img src="img/pc-stress-test-running.png" alt="" width="1204" height="881"></a>
       <div class="body">
         <div class="title">
           <img src="img/logo-pc-stress-test.png" alt="" width="44" height="44">
@@ -86,13 +94,13 @@
         <p class="tagline">Je váš počítač stabilní?</p>
         <p>Zatíží procesor a paměť stolního počítače nebo notebooku, každý výsledek zkontroluje a srozumitelně řekne, jestli počítač zůstal stabilní.</p>
         <ul>
-          <li>Po výměně paměti nebo procesoru, po zapnutí XMP/EXPO či přetaktování</li>
+          <li>Po osazení nové paměti nebo procesoru, po zapnutí XMP/EXPO či přetaktování</li>
           <li>Když počítač bez zjevné příčiny zamrzá nebo se restartuje</li>
           <li>Protokol se ukládá průběžně, takže přežije i pád počítače</li>
         </ul>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows 10 a 11</a>
-          <a href="zatezovy-test-pc.html">Windows 7 a podrobnosti&nbsp;→</a>
+          <a class="btn btn-primary" aria-label="Stáhnout pro Windows 10 a 11: Total PC Stress Test" href="https://github.com/PetrMlejnek/total-pc-stress-test/releases/latest/download/TotalPcStressTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows&nbsp;10 a&nbsp;11</a>
+          <a href="zatezovy-test-pc.html" aria-label="Windows 7 a podrobnosti: Total PC Stress Test">Windows&nbsp;7 a&nbsp;podrobnosti&nbsp;→</a>
         </div>
         <p class="meta" data-release="PetrMlejnek/total-pc-stress-test" data-asset="TotalPcStressTest.exe" data-template="Verze {version} · {date} · {size}">Jeden soubor, nic se neinstaluje</p>
       </div>
@@ -107,18 +115,18 @@
     <div class="grid">
       <div class="feature">
         <h3>Výsledek obyčejnými slovy</h3>
-        <p>Nenechají vás s tabulkou čísel. Řeknou, co našly, co to znamená a co s tím dělat.</p>
+        <p>Nenechají vás jen s tabulkou čísel. Řeknou, co našly, co to znamená a co s tím dělat.</p>
       </div>
       <div class="feature">
         <h3>Jeden soubor, žádná instalace</h3>
-        <p>Stáhnete, spustíte, a když program nepotřebujete, soubor smažete. Hodí se i na flash disk do servisní výbavy.</p>
+        <p>Stáhnete, spustíte, a když už program nepotřebujete, soubor smažete. Hodí se i na flash disk do servisní výbavy.</p>
       </div>
       <div class="feature">
-        <h3>Poctivě o tom, co test nedokáže</h3>
-        <p>Každý výsledek uvádí, co test opravdu prověřil a co ne. Čistý výsledek nevydávají za záruku.</p>
+        <h3>Poctivě o&nbsp;tom, co test nedokáže</h3>
+        <p>Zátěžový test u výsledku uvádí, co skutečně prověřil a co ne. Test disku řekne, když rychlý test prošel jen vzorky a když test čtení část disku prověřit nemohl. Výsledek bez chyb není záruka.</p>
       </div>
       <div class="feature">
-        <h3>Běží i na starých počítačích</h3>
+        <h3>Běží i&nbsp;na starých počítačích</h3>
         <p>Windows 7 až 11, 32bitové i 64bitové. Total Disk Test otestoval i pevný disk z roku 1989.</p>
       </div>
       <div class="feature">
@@ -136,9 +144,9 @@
 <section>
   <div class="wrap">
     <h2>Jak začít</h2>
-    <ol class="steps cols">
+    <ol class="steps cols" role="list">
       <li><strong>Stáhněte soubor</strong><span>Pro Windows 10 a 11 je jeden soubor, pro Windows 7 druhý. Oba najdete na stránce každého nástroje.</span></li>
-      <li><strong>Spusťte ho</strong><span>Nic se neinstaluje. Soubory nejsou digitálně podepsané, takže Windows může při prvním spuštění zobrazit upozornění: zvolte Další informace a pak Přesto spustit.</span></li>
+      <li><strong>Spusťte ho</strong><span>Nic se neinstaluje. Soubory nejsou digitálně podepsané, takže Windows mohou při prvním spuštění zobrazit upozornění: zvolte <em>Další informace</em> a pak <em>Přesto spustit</em>.</span></li>
       <li><strong>Přečtěte si výsledek</strong><span>Stav disku uvidíte hned po spuštění. Zátěžový test běží tak dlouho, jak zvolíte, a na konci napíše verdikt.</span></li>
     </ol>
   </div>
@@ -146,7 +154,7 @@
 
 <section class="alt">
   <div class="wrap">
-    <h2>Zdarma, a zdarma to zůstane</h2>
+    <h2>Zdarma, a&nbsp;zdarma to zůstane</h2>
     <p class="intro">V programech není nic zamčené a samy o peníze nikdy nežádají. Pokud vám pomohly, můžete autorovi poděkovat dobrovolným příspěvkem na <a href="https://ko-fi.com/petrmlejnek">ko-fi.com/petrmlejnek</a>. Příspěvek je poděkování; nezakládá nárok na podporu ani na záruku.</p>
   </div>
 </section>

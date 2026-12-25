@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Total Disk Test – bezplatná kontrola pevných disků, SSD a flash disků</title>
-<meta name="description" content="Bezplatný program pro Windows, který řekne, jestli je pevný disk, SSD nebo flash disk zdravý: stav podle SMART, teplota, test povrchu s mapou vadných bloků a kontrola falešné kapacity. Jeden soubor, nic se neinstaluje.">
+<meta name="description" content="Bezplatný program pro Windows, který řekne, jestli je pevný disk, SSD nebo flash disk zdravý: stav podle SMART, teplota, test povrchu s mapou chybných bloků a kontrola falešné kapacity. Jeden soubor, nic se neinstaluje.">
 <link rel="canonical" href="https://totaltest.cz/test-disku.html">
 <link rel="alternate" hreflang="en" href="https://totaltest.org/disk-test.html">
 <link rel="alternate" hreflang="cs" href="https://totaltest.cz/test-disku.html">
@@ -12,9 +12,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Total Test">
 <meta property="og:title" content="Total Disk Test – bezplatná kontrola pevných disků, SSD a flash disků">
-<meta property="og:description" content="Bezplatný program pro Windows, který řekne, jestli je pevný disk, SSD nebo flash disk zdravý: stav podle SMART, teplota, test povrchu s mapou vadných bloků a kontrola falešné kapacity. Jeden soubor, nic se neinstaluje.">
+<meta property="og:description" content="Bezplatný program pro Windows, který řekne, jestli je pevný disk, SSD nebo flash disk zdravý: stav podle SMART, teplota, test povrchu s mapou chybných bloků a kontrola falešné kapacity. Jeden soubor, nic se neinstaluje.">
 <meta property="og:url" content="https://totaltest.cz/test-disku.html">
 <meta property="og:image" content="https://totaltest.cz/img/disk-test-hdd-cs.png">
+<meta property="og:image:width" content="1204">
+<meta property="og:image:height" content="881">
+<meta property="og:image:alt" content="Okno programu Total Disk Test se selhávajícím pevným diskem: stav Špatný a mapa úplného testu čtení s chybnými a pomalými bloky">
 <meta property="og:locale" content="cs_CZ">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo-disk-test.png">
@@ -28,17 +31,18 @@
   "operatingSystem": "Windows 7, Windows 10, Windows 11",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CZK" },
   "author": { "@type": "Person", "name": "Petr Mlejnek" },
-  "license": "https://opensource.org/licenses/MIT",
+  "license": "https://opensource.org/license/mit",
   "downloadUrl": "https://github.com/PetrMlejnek/total-disk-test/releases/latest",
   "url": "https://totaltest.cz/test-disku.html"
 }
 </script>
 </head>
 <body class="disk">
+<a class="skip" href="#main">Přeskočit na obsah</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
+    <a class="brand" href="./"><img src="img/logo-disk-test.png" alt="" width="28" height="28">Total Test</a>
     <nav class="site-nav" aria-label="Nástroje">
       <a href="test-disku.html" aria-current="page">Total Disk Test</a>
       <a href="zatezovy-test-pc.html">Total PC Stress Test</a>
@@ -47,23 +51,24 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero">
   <div class="wrap">
+    <p class="eyebrow">Bezplatný nástroj pro Windows</p>
     <div class="hero-title">
       <img src="img/logo-disk-test.png" alt="" width="60" height="60">
       <h1>Total Disk Test</h1>
     </div>
     <p class="lead">Bezplatná kontrola pevných disků, SSD a flash disků pro Windows. Řekne Dobrý, Pozor nebo Špatný a napíše proč.</p>
     <div class="actions">
-      <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows 10 a 11</a>
+      <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Stáhnout pro Windows&nbsp;10 a&nbsp;11</a>
       <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest-Win7.exe">Stáhnout pro Windows 7</a>
     </div>
-    <p class="meta" data-release="PetrMlejnek/total-disk-test" data-asset="TotalDiskTest.exe" data-template="Verze {version} · vydáno {date} · {size} · zdarma">Zdarma · jeden soubor · nic se neinstaluje</p>
+    <p class="meta" data-release="PetrMlejnek/total-disk-test" data-asset="TotalDiskTest.exe" data-template="Verze {version} · {date} · {size}">Zdarma · jeden soubor · nic se neinstaluje</p>
 
     <figure>
-      <div class="frame"><img src="img/disk-test-hdd-cs.png" alt="Okno programu Total Disk Test se selhávajícím pevným diskem: stav Špatný a mapa úplného testu čtení s chybnými a pomalými bloky" width="1204" height="881"></div>
+      <div class="frame"><a href="img/disk-test-hdd-cs.png"><img src="img/disk-test-hdd-cs.png" alt="Okno programu Total Disk Test se selhávajícím pevným diskem: stav Špatný a mapa úplného testu čtení s chybnými a pomalými bloky" width="1204" height="881"></a></div>
       <figcaption>Selhávající pevný disk: stav Špatný a úplný test čtení, který našel nečitelné bloky (červené) a pomalé bloky (oranžové). Snímek ukazuje vymyšlená ukázková data, ne skutečný disk.</figcaption>
     </figure>
   </div>
@@ -78,12 +83,12 @@
         <p>Dobrý, Pozor nebo Špatný, vyhodnoceno z údajů SMART, které si disk vede sám. U stavu je vždy napsaný důvod.</p>
       </div>
       <div class="feature">
-        <h3>Test povrchu s mapou</h3>
+        <h3>Test povrchu s&nbsp;mapou</h3>
         <p>Rychlý test projde vzorky po celém disku zhruba za minutu. Úplný test prověří každý sektor. Mapa ukáže, kde jsou chybné a pomalé bloky.</p>
       </div>
       <div class="feature">
         <h3>Padělané flash disky</h3>
-        <p>Úplný test zápisu ověří, že flash disk nebo paměťová karta má opravdu kapacitu, kterou udává.</p>
+        <p>Úplný test zápisu, který disk smaže, ukáže, jestli flash disk nebo paměťová karta má opravdu kapacitu, kterou udává. Ověřeno je to zatím jen na napodobeninách padělku; paměťové karty ještě vyzkoušeny nebyly.</p>
       </div>
       <div class="feature">
         <h3>Životnost, teplota, provoz</h3>
@@ -91,7 +96,7 @@
       </div>
       <div class="feature">
         <h3>Každý údaj vysvětlený</h3>
-        <p>Všechny atributy SMART mají barevnou značku stavu a vysvětlení běžnou řečí: co znamenají a kdy je důvod se znepokojit.</p>
+        <p>Všechny atributy SMART mají barevnou značku stavu a vysvětlení běžnou řečí: co znamenají a kdy je důvod k obavám.</p>
       </div>
       <div class="feature">
         <h3>Vlastní test disku</h3>
@@ -101,7 +106,7 @@
 
     <div class="note">
       <strong>Test zápisu smaže disk.</strong>
-      Test čtení na disku nic nemění. Test zápisu zruší všechny oddíly a přepíše data, proto ho pouštějte jen na disk, jehož obsah už nepotřebujete. Program si před ním vyžádá potvrzení.
+      Test čtení na disku nic nemění. Test zápisu zruší všechny oddíly a přepíše data, proto ho spouštějte jen na disku, jehož obsah už nepotřebujete. Platí to i pro rychlý test zápisu a pro oba testy po sobě. Program si před ním vyžádá potvrzení.
     </div>
   </div>
 </section>
@@ -109,21 +114,21 @@
 <section>
   <div class="wrap">
     <h2>Jak disk zkontrolovat</h2>
-    <ol class="steps">
+    <ol class="steps" role="list">
       <li><strong>Podívejte se na Stav disku</strong><span>Vyberte disk nahoře v okně. Špatný znamená, že disk nemáte používat na nic, na čem vám záleží.</span></li>
       <li><strong>Spusťte rychlý test čtení</strong><span>Červené bloky nebo hodně oranžových znamenají poškozený disk.</span></li>
-      <li><strong>Chcete mít jistotu? Úplný test čtení</strong><span>Přečte celý disk. U velkých disků trvá hodiny a může běžet na pozadí.</span></li>
-      <li><strong>Prázdný disk: oba testy po sobě</strong><span>U disku, který stejně budete mazat, je to nejdůkladnější kontrola: celý se zapíše a pak přečte.</span></li>
+      <li><strong>Chcete větší jistotu? Úplný test čtení</strong><span>Projde celý disk. U velkých disků trvá hodiny a může běžet na pozadí. U SSD a u pevného disku s podporou TRIM doopravdy prověří jen místa, kde jsou data; výsledek uvede, jakou část disku tvořila prázdná místa.</span></li>
+      <li><strong>Prázdný disk: oba testy po sobě</strong><span>U disku, který stejně budete mazat, je to nejdůkladnější kontrola: pevný disk se celý zapíše a pak přečte, u SSD a flash disku se zapsaná data přečtou zpět a porovnají. Samotný test zápisu pevný disk zpětně nečte.</span></li>
     </ol>
-    <p class="tip">Testujte vždy jen jeden disk. Vadný disk dokáže zdržet i ostatní disky ve stejném rámečku a zkreslit jejich výsledek.</p>
+    <p class="tip">Testujte vždy jen jeden disk. Vadný disk dokáže zdržet i ostatní disky ve stejném rámečku a zkreslit jejich výsledek. Když test skončí sám předčasně, je disk vadný, nebo špatně připojený: zkuste jednou jiný kabel, rámeček nebo port, a pokud je výsledek stejný, přestaňte disk používat.</p>
 
     <div class="gallery">
       <figure>
-        <div class="frame"><img src="img/disk-test-ssd-cs.png" alt="Total Disk Test s opotřebeným SSD: stav Špatný, zbývají 3 % životnosti" width="1204" height="881" loading="lazy"></div>
-        <figcaption>Opotřebené SSD, kterému zbývají 3 % životnosti, po rychlém testu čtení. Ukázková data.</figcaption>
+        <div class="frame"><a href="img/disk-test-ssd-cs.png"><img src="img/disk-test-ssd-cs.png" alt="Total Disk Test s opotřebeným SSD: stav Špatný, zbývají 3&nbsp;% životnosti" width="1204" height="881" loading="lazy"></a></div>
+        <figcaption>Opotřebené SSD, kterému zbývají 3&nbsp;% životnosti, po rychlém testu čtení. Ukázková data.</figcaption>
       </figure>
       <figure>
-        <div class="frame"><img src="img/disk-test-dark-cs.png" alt="Total Disk Test v tmavém vzhledu s tabulkou SMART" width="1204" height="881" loading="lazy"></div>
+        <div class="frame"><a href="img/disk-test-dark-cs.png"><img src="img/disk-test-dark-cs.png" alt="Total Disk Test v tmavém vzhledu s tabulkou SMART" width="1204" height="881" loading="lazy"></a></div>
         <figcaption>Tmavý vzhled s tabulkou SMART. Program se umí řídit nastavením Windows.</figcaption>
       </figure>
     </div>
@@ -137,31 +142,31 @@
       <div class="verdict ok"><strong>Dobrý</strong><span>SMART nehlásí žádný problém.</span></div>
       <div class="verdict warn"><strong>Pozor</strong><span>Disk ještě funguje, ale jeví známky opotřebení nebo poškození. Zálohujte data a počítejte s výměnou.</span></div>
       <div class="verdict bad"><strong>Špatný</strong><span>Na disk se přestaňte spoléhat.</span></div>
-      <div class="verdict"><strong>Neznámý</strong><span>Disk nebo jeho adaptér USB údaje SMART neposkytuje. Flash disky a paměťové karty je neposkytují nikdy; o nich něco řekne jen test povrchu.</span></div>
+      <div class="verdict"><strong>Neznámý</strong><span>Disk nebo jeho adaptér USB údaje SMART neposkytuje. Flash disky a paměťové karty je zpravidla neposkytují; o nich něco řekne jen test povrchu.</span></div>
     </div>
-    <p class="tip">Žádný test nezaručí, že disk zítra neselže. Zálohujte.</p>
+    <p class="tip">Test, který nenajde chybu, neudělá z disku se stavem Špatný zdravý disk: opotřebované SSD přečte, co se zapsalo před chvílí, ale starší data může ztratit. Žádný test nezaručí, že disk zítra neselže. Zálohujte.</p>
   </div>
 </section>
 
 <section id="stazeni">
   <div class="wrap">
-    <h2>Stažení a spuštění</h2>
+    <h2>Stažení a&nbsp;spuštění</h2>
     <p class="intro">Program je jeden soubor a nic se neinstaluje.</p>
     <div class="downloads">
       <div class="download">
-        <h3>Windows 10 a 11</h3>
+        <h3>Windows&nbsp;10 a&nbsp;11</h3>
         <p><code>TotalDiskTest.exe</code>, pro 64bitové i 32bitové Windows.</p>
-        <a class="btn btn-primary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe">Stáhnout</a>
+        <a class="btn btn-primary" aria-label="Stáhnout TotalDiskTest.exe pro Windows 10 a 11" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest.exe">Stáhnout</a>
       </div>
       <div class="download">
         <h3>Windows 7</h3>
-        <p><code>TotalDiskTest-Win7.exe</code>, tentýž program sestavený pro to, co mají Windows 7 v sobě.</p>
-        <a class="btn btn-secondary" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest-Win7.exe">Stáhnout</a>
+        <p><code>TotalDiskTest-Win7.exe</code>, tentýž program sestavený pro .NET Framework 3.5, který mají Windows 7 v sobě.</p>
+        <a class="btn btn-secondary" aria-label="Stáhnout TotalDiskTest-Win7.exe pro Windows 7" href="https://github.com/PetrMlejnek/total-disk-test/releases/latest/download/TotalDiskTest-Win7.exe">Stáhnout</a>
       </div>
     </div>
-    <ul class="plain">
-      <li><strong>Windows může před spuštěním varovat.</strong> Program není digitálně podepsaný, takže se při prvním spuštění může objevit upozornění „Systém Windows ochránil váš počítač“. Zvolte <em>Další informace</em> a pak <em>Přesto spustit</em>. Kontrolní součet každého souboru je v <a href="https://github.com/PetrMlejnek/total-disk-test/releases/latest">poznámkách k vydání</a>.</li>
-      <li><strong>Program požádá o oprávnění správce.</strong> Potřebuje je ke čtení údajů SMART a k přímému přístupu na disk.</li>
+    <ul class="plain" role="list">
+      <li><strong>Windows mohou před spuštěním varovat.</strong> Program není digitálně podepsaný, takže se při prvním spuštění může objevit upozornění „Systém Windows ochránil váš počítač“. Zvolte <em>Další informace</em> a pak <em>Přesto spustit</em>. Inteligentní řízení aplikací ve Windows 11 může nepodepsaný program tam, kde je zapnuté, zablokovat úplně. Kontrolní součet každého souboru je v <a href="https://github.com/PetrMlejnek/total-disk-test/releases/latest">poznámkách k vydání</a>.</li>
+      <li><strong>Program požádá o oprávnění správce.</strong> Potřebuje je ke čtení údajů SMART a k přímému přístupu k disku.</li>
       <li><strong>Aktualizace:</strong> stáhněte novější soubor a starý jím nahraďte. Nastavení jazyka zůstane.</li>
     </ul>
   </div>
@@ -169,22 +174,22 @@
 
 <section class="alt">
   <div class="wrap">
-    <h2>S čím funguje</h2>
-    <div class="grid">
+    <h2>S&nbsp;čím funguje</h2>
+    <div class="grid three">
       <div class="feature">
         <h3>Disky</h3>
-        <p>Pevné disky a SSD přes SATA, disky NVMe, disky v USB rámečcích, flash disky, paměťové karty a staré disky IDE.</p>
+        <p>Pevné disky a SSD přes SATA, disky NVMe, disky v rámečcích USB, flash disky, paměťové karty a staré disky IDE. Disk IDE nikdy nepřipojujte ani neodpojujte za chodu počítače.</p>
       </div>
       <div class="feature">
         <h3>Windows</h3>
-        <p>Windows 7 až 11, 32bitové i 64bitové. Zatím je vyzkoušen na Windows 11 a na 32bitových Windows 7.</p>
+        <p>Windows 7 až 11, 32bitové i 64bitové. Zatím je vyzkoušen na Windows 11 a na 32bitových Windows 7, na Windows 10, 8 a 8.1 ještě ne.</p>
       </div>
       <div class="feature">
         <h3>Jazyky</h3>
-        <p>Čeština, angličtina, němčina, španělština, francouzština, italština, nizozemština, polština, portugalština, ruština, slovenština, ukrajinština, čínština a japonština.</p>
+        <p>Čeština, angličtina, němčina, španělština, francouzština, italština, nizozemština, polština, brazilská portugalština, ruština, slovenština, ukrajinština, zjednodušená čínština a japonština. Češtinu a angličtinu psal autor; ostatní jsou strojové překlady, které zatím žádný rodilý mluvčí nekontroloval.</p>
       </div>
     </div>
-    <p class="intro">Program se zkouší na skutečných discích a seznam toho, co je ověřeno a co ne, je veřejný: <a href="https://github.com/PetrMlejnek/total-disk-test/blob/main/docs/tested-hardware.cs.md">Co je ověřeno</a>.</p>
+    <p class="intro">Program se zkouší na skutečných discích a seznam toho, co je ověřeno a co ne, je veřejný: <a href="https://github.com/PetrMlejnek/total-disk-test/blob/main/docs/tested-hardware.cs.md">Co&nbsp;je&nbsp;ověřeno</a>.</p>
   </div>
 </section>
 
@@ -194,7 +199,7 @@
     <div class="faq">
       <details>
         <summary>Smaže test moje data?</summary>
-        <p>Test čtení, čtení údajů SMART ani vlastní test disku na disku nic nemění. Data smaže jen test zápisu, a ten si před spuštěním vyžádá potvrzení.</p>
+        <p>Test čtení, čtení údajů SMART ani vlastní test disku na něm nic nemění. Data smaže jen test zápisu, ať je úplný, rychlý, nebo oba testy po sobě, a ten si před spuštěním vyžádá potvrzení.</p>
       </details>
       <details>
         <summary>Je program opravdu zdarma?</summary>
@@ -206,18 +211,18 @@
       </details>
       <details>
         <summary>Stav je Dobrý. Můžu disku věřit?</summary>
-        <p>Stav vychází z údajů, které o sobě vede sám disk. Než disku svěříte data, pusťte i test povrchu, nejlépe úplný. A zálohujte: žádný test nezaručí, že disk zítra neselže.</p>
+        <p>Stav vychází z údajů, které o sobě vede sám disk. Než disku svěříte data, spusťte i test povrchu, nejlépe úplný. U SSD test čtení prověří jen místa, kde jsou data; celé SSD prověří až test zápisu, který ho ale smaže. A zálohujte: žádný test nezaručí, že disk zítra neselže.</p>
       </details>
       <details>
         <summary>Proč flash disk ukazuje stav Neznámý?</summary>
-        <p>Flash disky, paměťové karty a velmi staré disky údaje SMART neposkytují. O jejich kondici řekne něco jen test povrchu.</p>
+        <p>Flash disky, paměťové karty a velmi staré disky údaje SMART zpravidla neposkytují. O jejich kondici něco řekne jen test povrchu.</p>
       </details>
     </div>
-    <ul class="links">
+    <ul class="links" role="list">
       <li><a href="https://github.com/PetrMlejnek/total-disk-test/blob/main/README.cs.md">Podrobný návod</a></li>
       <li><a href="https://github.com/PetrMlejnek/total-disk-test">Zdrojový kód na GitHubu</a></li>
       <li><a href="https://github.com/PetrMlejnek/total-disk-test/issues/new/choose">Nahlásit chybu</a></li>
-      <li><a href="zatezovy-test-pc.html">Zátěžový test procesoru a paměti: Total PC Stress Test</a></li>
+      <li><a href="zatezovy-test-pc.html">Zátěžový test procesoru a&nbsp;paměti: Total PC Stress Test</a></li>
     </ul>
   </div>
 </section>
